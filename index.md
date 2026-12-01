@@ -2,7 +2,7 @@ cse 29:
 
 [i added a second link](./test.md)
 
-**my favorite photo of all time**
+**my favorite photo of all time (hover over it)**
 
 
 <div class="photo-tilt" data-tilt data-tilt-glare data-tilt-max-glare="0.4" data-tilt-scale="1.05">
